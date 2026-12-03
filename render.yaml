@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: quicksave
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: FILE_RETENTION_HOURS
+        value: "6"
