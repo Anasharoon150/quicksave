@@ -1,1 +1,30 @@
-
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171717"><meta name="description" content="QuickSave saves media from Pinterest Pins you have permission to download.">
+  <link rel="manifest" href="/static/manifest.webmanifest"><link rel="icon" href="/static/icon.svg">
+  <link rel="apple-touch-icon" href="/static/icon-192.png"><link rel="stylesheet" href="/static/style.css">
+  <title>QuickSave</title>
+</head>
+<body>
+<main class="shell">
+  <header><div class="brand"><span class="logo">↓</span><div><h1>QuickSave</h1><p>Pinterest media saver</p></div></div><span class="pill">PWA</span></header>
+  <section class="panel">
+    <div class="intro"><h2>Save a Pin in seconds.</h2><p>Share a Pinterest Pin here, or paste its link below.</p></div>
+    <form id="form">
+      <label for="url">Pinterest link</label>
+      <div class="inputrow"><input id="url" type="url" placeholder="https://pin.it/..." autocomplete="url" required><button id="fetch" type="submit">Fetch</button></div>
+    </form>
+    <div id="status" class="status" aria-live="polite">Ready when you are.</div>
+    <section id="result" class="result hidden">
+      <div class="fileicon" id="fileicon">▶</div><div class="fileinfo"><strong id="filename">Pinterest media</strong><span id="filekind">Ready to save</span></div>
+      <a id="download" class="download" href="#">↓ Download file</a>
+    </section>
+    <button id="install" class="install hidden" type="button">Install QuickSave</button>
+  </section>
+  <section class="how"><h3>Fastest way on Android</h3><ol><li>Open a Pin in Pinterest.</li><li>Tap <b>⋯ → Share</b>.</li><li>Choose <b>QuickSave</b>.</li><li>Tap <b>Download file</b>.</li></ol></section>
+  <footer>Use only for media you own or have permission to save. Files are temporary.</footer>
+</main>
+<script src="/static/app.js"></script>
+</body></html>
